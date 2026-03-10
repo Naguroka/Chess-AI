@@ -1,0 +1,10 @@
+customtkinter
+numpy
+pillow
+pyautogui
+pynput
+python-chess
+mss
+torch
+requests
+websocket-client
